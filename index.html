@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- title -->
+    <title>Techno Store</title>
+    <!-- link css -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- link style font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./all.min.css">
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- link icon -->
+    <link rel="icon" href="./imgs/title.webp">
+</head>
+<body>
+    <header class="w-full fixed top-0 z-10">
+        <nav class="w-full p-2 bg-green-600">
+            <div class="w-full grid lg:grid-cols-3 md:grid-cols-3 sm:grid-cols-1 liars">
+                <div class="w-full flex justify-center lg:col-span-1 md:col-span-1">
+                    <div class="w-full m-auto flex justify-between">
+                        <div class="flex items-center gap-3">
+                            <img src="./imgs/logo.webp" alt="logo" class=" w-14 h-14">
+                            <h1 class="font text-2xl font-bold">Techno Store</h1>
+                        </div>
+                        <div>
+                            <button onclick="showSlide()" class="p-2 border-2 border-black rounded-md text-2xl show"><i id="icon" class="fa-solid fa-bars"><p class="hidden">.</p></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full div-link lg:col-span-2 md:col-span-2" id="slider">
+                    <ul class="flex justify-center gap-24 ul-link p-2">
+                        <li class="mt-1 to-mobile"><a href="#home" class="home font text-2xl font-semibold hover:p-3 hover:bg-black hover:text-green-600 hover:rounded-md duration-300">Home</a></li>
+                        <li class="mt-1 to-mobile"><a href="#about" class="about font text-2xl font-semibold hover:p-3 hover:bg-black hover:text-green-600 hover:rounded-md duration-300">About</a></li>
+                        <li class="mt-1 to-mobile"><a href="#Sections" class="Sections font text-2xl font-semibold hover:p-3 hover:bg-black hover:text-green-600 hover:rounded-md duration-300">Sections</a></li>
+                        <li class="mt-1 to-mobile"><a href="#Contact" class="Contact font text-2xl font-semibold hover:p-3 hover:bg-black hover:text-green-600 hover:rounded-md duration-300">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- home -->
+    <section id="home" class="w-full bg-green-600 p-5 mt-28 rounder">
+        <div class="w-full grid lg:grid-cols-3 md:grid-cols-3 sm:grid-cols-1">
+            <div></div>
+            <div class="w-full">
+                <img src="./imgs/logo.webp" alt="brand" class="w-[30%] m-auto animated">
+                <h1 class="font text-6xl text-center font-bold mt-3 autoFont">Techno Store</h1>
+            </div>
+            <div></div>
+        </div>
+        <div class="w-[60%] m-auto text-center mt-5 showText">
+            <p class="text-2xl font"><span class="p-1 px-3 bg-black text-green-600 rounded-md">Techno Store</span> is your trusted destination for computers, laptops, and cutting-edge tech accessories. We offer top brands, reliable performance, and professional support at competitive prices.</p>
+        </div>
+        <div class="mt-5 w-full grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1">
+            <div class="w-full p-2">
+                <div class="w-[80%] m-auto border-4 border-black rounded-2xl p-2 text-center hover:-translate-y-2 duration-200">
+                    <i class="fa-solid fa-desktop m-auto w-20 h-20"></i>
+                    <p class="text-2xl font font-semibold">Desktop Screen</p>
+                    <div class="mt-5">
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full p-2">
+                <div class="w-[80%] m-auto border-4 border-black rounded-2xl p-2 text-center hover:-translate-y-2 duration-200">
+                    <i class="fa-solid fa-laptop m-auto w-20 h-20"></i>
+                    <p class="text-2xl font font-semibold">Laptop</p>
+                    <div class="mt-5">
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full p-2">
+                <div class="w-[80%] m-auto border-4 border-black rounded-2xl p-2 text-center hover:-translate-y-2 duration-200">
+                    <i class="fa-solid fa-computer m-auto w-20 h-20"></i>
+                    <p class="text-2xl font font-semibold">Computer</p>
+                    <div class="mt-5">
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                        <i class="fa-solid fa-star text-yellow-400 w-8 h-8"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- about -->
+    <section id="about" class="w-full mt-32">
+        <div>
+            <h1 class="text-center text-6xl text-green-600 summaryFont infoAbout">AbOuT</h1>
+        </div>
+        <div class="w-[70%] m-auto grid lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-1 mt-10">
+            <div class="w-full mt-5">
+                <img src="./imgs/about.webp" alt="about" class="border-4 border-green-600 rounded-3xl">
+            </div>
+            <div class="text-center mt-5">
+                <h1 class="font text-4xl font-bold text-green-600">Techno Store</h1>
+                <div class="w-[80%] m-auto mt-5">
+                    <p class="p-3 text-green-600 border-l-8 border-green-600 font-semibold text-2xl">High-quality tech solutions for modern needs.</p>
+                    <p class="mt-3 p-3 text-blac bg-green-600 rounded-lg font-semibold text-2xl">Reliable products and trusted brands.</p>
+                    <p class="mt-3 p-3 text-green-600 border-l-8 border-green-600 font-semibold text-2xl">Expert support for every customer.</p>
+                    <p class="mt-3 p-3 text-blac bg-green-600 rounded-lg font-semibold text-2xl">Focus on innovation and performance.</p>
+                    <p class="mt-3 p-3 text-green-600 border-l-8 border-green-600 font-semibold text-2xl">Committed to customer satisfaction.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Sections -->
+    <section id="Sections" class="w-full mt-32">
+        <div>
+            <h1 class="text-center text-6xl text-green-600 summaryFont infoSections">SeCtIoNs</h1>
+        </div>
+        <div id="Computer" class="w-full flex justify-center gap-4 mt-8">
+            <h1 class="text-center text-4xl text-green-600 summaryFont mt-2">Smart Phone</h1>
+            <img src="./imgs/Phone.webp" alt="" class="w-16 h-16">
+        </div>
+        <div id="Laptop" class="w-full flex justify-center gap-4 mt-8">
+            <h1 class="text-center text-4xl text-green-600 summaryFont mt-2">Laptop</h1>
+            <img src="./imgs/laptop.webp" alt="" class="w-16 h-16">
+        </div>
+        <div id="System" class="w-full flex justify-center gap-4 mt-8">
+            <h1 class="text-center text-4xl text-green-600 summaryFont mt-2">Man Smart Watches</h1>
+            <img src="./imgs/watch.webp" alt="" class="w-16 h-16">
+        </div>
+        <div id="Accessories" class="w-full flex justify-center gap-4 mt-8">
+            <h1 class="text-center text-4xl text-green-600 summaryFont mt-2">Woman Smart Watches</h1>
+            <img src="./imgs/watch.webp" alt="" class="w-16 h-16">
+        </div>
+        <div class="w-[40%] grid lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-1 m-auto mt-10 gap-4 autoWidth">
+            <div onmouseover="showComputer()" onmouseleave="hideItems()">
+                <a href="./smartPhone.html">
+                    <img src="./imgs/proPhone.webp" alt="proComputer" class="w-full rounded-2xl border-4 border-green-600 mt-5">
+                </a>
+            </div>
+            <div class="w-full" onmouseover="showLaptop()" onmouseleave="hideItems()">
+                <a href="./laptop.html">
+                    <img src="./imgs/proLabtop.webp" alt="laptop" class="w-full rounded-3xl border-4 border-green-600 mt-5 m-auto">
+                </a>
+            </div>
+            <div class="w-full" onmouseover="showSystem()" onmouseleave="hideItems()">
+                <a href="./watch.html">
+                    <img src="./imgs/proWatches.webp" alt="proPC" class="w-full rounded-3xl border-4 border-green-600 mt-5 m-auto">
+                </a>
+            </div>
+            <div>
+                <a href="./womanWatch.html" onmouseover="showAccessories()" onmouseleave="hideItems()">
+                    <img src="./imgs/woWatch.webp" alt="proAccessories" class="w-full rounded-2xl border-4 border-green-600 mt-5">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="Contact" class="w-full mt-32">
+        <div>
+            <h1 class="text-center text-6xl text-green-600 summaryFont infoContact">CoNtAcT</h1>
+        </div>
+        <div class="w-[90%] m-auto grid lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-1 mt-10 gap-5">
+            <div class="w-full mt-5">
+                <div class="w-full grid lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-1 gap-3">
+                    <div class="p-7 bg-green-600 rounded-2xl text-center hover:scale-110 duration-300 border-4 border-black">
+                        <i class="fa-solid fa-mobile-screen w-20 h-20 text-black animated"></i>
+                        <p class="mt-8 font text-2xl text-black font-semibold">+020 10123654789</p>
+                        <p class="mt-5 font text-2xl text-black font-semibold">+020 11123654789</p>
+                        <p class="mt-5 font text-2xl text-black font-semibold">+020 12123654789</p>
+                    </div>
+                    <div class="p-11 bg-green-600 rounded-2xl text-center hover:scale-110 duration-300 border-4 border-black">
+                        <i class="fa-brands fa-whatsapp w-20 h-20 text-black animated"></i>
+                        <p class="mt-8 font text-2xl text-black font-semibold">+020 10123654789</p>
+                        <p class="mt-5 font text-2xl text-black font-semibold">+020 11123654789</p>
+                        <p class="mt-5 font text-2xl text-black font-semibold">+020 12123654789</p>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full mt-5">
+                <div class="border-4 border-green-600 rounded-2xl text-center p-3">
+                    <i class="fa-regular fa-comment-dots w-20 h-20 text-green-600 mt-2"></i>
+                    <input id="inpText" type="text" class="w-[90%] m-auto p-2 bg-transparent text-white font rounded-xl outline-none border-4 border-white focus:border-green-600 text-center mt-4" placeholder="Your Name">
+                    <textarea id="areaText" placeholder="Your Order/Question" class="w-[90%] m-auto bg-transparent text-white font rounded-xl outline-none border-4 border-white focus:border-green-600 text-center mt-4"></textarea><br>
+                    <button onclick="send()" class="w-36 border-4 border-white p-1 rounded-xl text-3xl mt-7 active:translate-y-1 duration-150"><i id="Icon" class="fa-regular fa-envelope text-green-600"><p class="hidden">.</p></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- hide error -->
+    <section id="errorPage" class="hide">
+        <div class="w-full h-screen bg-black/90 grid lg:grid-cols-3 md:grid-cols-3 sm:grid-cols-1 fixed top-0 z-30">
+            <div></div>
+            <div class="w-full h-screen flex justify-center items-center">
+                <img src="./imgs/Error.webp" alt="error" class="w-[90%] border-4 border-green-700 rounded-2xl">
+            </div>
+            <div></div>
+        </div>
+    </section>
+
+    <!-- true send -->
+    <section id="truePage" class="hideSend">
+        <div class="w-full h-screen bg-black/90 grid lg:grid-cols-3 md:grid-cols-3 sm:grid-cols-1 fixed top-0 z-30">
+            <div></div>
+            <div class="w-full h-screen flex flex-col items-center">
+                <!-- <i class="fa-regular fa-paper-plane w-20 h-20 text-white mt-10 rotate-[135deg] rotSend"></i> -->
+                <img src="./imgs/send.webp" alt="send" class="w-20 h-20 text-white mt-10 translate-y-[300px] rotSend">
+                <i id="Icon" class="fa-solid fa-envelope w-32 h-32 text-green-600 mt-52 relative z-40 scaleSend"></i>
+                <p class="textSend font text-2xl text-center font-bold mt-3 text-white">Techno Store</p>
+                <p class="textSend summaryFont text-1xl text-center font-bold mt-3 text-white">Thank you for send</p>
+            </div>
+            <div></div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="w-full mt-32">
+        <div class="w-full bg-green-600 p-2">
+            <div class="w-[90%] m-auto grid lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1">
+                <div class="w-full p-2 px-5">
+                    <p class="home font text-2xl font-semibold mt-10">Home</p>
+                    <p class="about font text-2xl font-semibold mt-10">About</p>
+                    <p class="Sections font text-2xl font-semibold mt-10">Sections</p>
+                    <p class="Contact font text-2xl font-semibold mt-10">Contact</p>
+                </div>
+                <div class="w-full p-2 px-5">
+                    <p class="font text-2xl font-semibold mt-10 day">Saturday To Wednesday</p>
+                    <p class="font text-2xl font-semibold mt-10 clock">9 Am To 10 Pm</p>
+                    <p class="font text-2xl font-semibold mt-10 day">Thursday To Friday</p>
+                    <p class="font text-2xl font-semibold mt-10 clock">12 Am To 10 Pm</p>
+                </div>
+                <div class="w-full p-2 px-5">
+                    <p class="font text-2xl font-semibold mt-10 good">High Quality</p>
+                    <p class="font text-2xl font-semibold mt-10 good">Trusted Brands</p>
+                    <p class="font text-2xl font-semibold mt-10 good">Best Prices</p>
+                    <p class="font text-2xl font-semibold mt-10 good">Fast Support</p>
+                </div>
+                <div class="w-full">
+                    <img src="./imgs/logo.webp" alt="logo" class="w-full animated">
+                </div>
+            </div>
+            <div class="w-full flex justify-center gap-10">
+                <p class="font text-8xl text-center font-bold mt-3 autoFont">Techno Store</p>
+                <a href="#" title="Top"><i class="fa-solid fa-jet-fighter-up w-16 h-16 text-black mt-7 hover:-translate-y-2 duration-200"></i></a>
+            </div>
+            <div class="w-[80%] m-auto mt-3 p-1 bg-black">
+            </div>
+        </div>
+        <div class="w-full p-2 bg-green-600">
+            <div class="w-[90%] p-2 m-auto mt-5 bg-green-600">
+                <p class="text-xl font font-semibold">Abdelkader Mahmoud . . .</p>
+                <div class="mt-5 flex justify-left gap-5">
+                    <a href="https://www.facebook.com/share/16fv1Xr1uu/" rel="noopener"  target="_blank" title="Facebook"><i class="fa-brands fa-facebook-f w-7 h-7 p-2 text-green-300 bg-black rounded-full hover:-translate-y-1 duration-200"></i></a>
+                    <a href="https://github.com/Abdelkader-programmer" rel="noopener" target="_blank" title="Github"><i class="fa-brands fa-github w-12 h-12 rounded-full hover:-translate-y-1 duration-200"></i></a>
+                    <a href="https://www.linkedin.com/in/abdelkader-mahmoud/" rel="noopener" target="_blank" title="Linkedin"><i class="fa-brands fa-linkedin-in w-7 h-7 p-2 text-green-300 bg-black rounded-xl hover:-translate-y-1 duration-200"></i></a>
+                    <a href="https://www.tiktok.com/@abdelkader6551?is_from_webapp=1&sender_device=pc" rel="noopener" target="_blank" title="Tiktok"><i class="fa-brands fa-tiktok w-7 h-7 p-2 text-green-300 bg-black rounded-xl hover:-translate-y-1 duration-200"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="w-full text-center">
+            <p class="text-white">Abdelkader Elshehawy@2026</p>
+        </div>
+    </footer>
+    <!-- link js -->
+    <script src="./all.min.js"></script>
+    <!-- link js -->
+    <script src="./main.js"></script>
+</body>
+</html>
